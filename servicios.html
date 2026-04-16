@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios Corporativos Lautring - Tarifas, Metodologías y Soluciones en Branding, Desarrollo Web y Meta Ads.">
+    <title>Servicios y Tarifas | Lautring Agencia Digital</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .detailed-services { padding-top: 130px; padding-bottom: 60px; display: flex; gap: 3rem; align-items: flex-start; }
+        .toc-sidebar { position: sticky; top: 100px; width: 250px; background: rgba(255,255,255,0.03); border: 1px solid var(--color-border); padding: 1.5rem; border-radius: 12px; }
+        .toc-sidebar a { display: block; color: var(--color-text-dim); text-decoration: none; margin-bottom: 0.8rem; transition: 0.3s; }
+        .toc-sidebar a:hover, .toc-sidebar a.active { color: var(--color-primary); font-weight: 600; }
+        .services-content { flex: 1; }
+        .service-anchor { scroll-margin-top: 100px; padding-bottom: 3.5rem; margin-bottom: 3.5rem; border-bottom: 1px solid var(--color-border); }
+        .service-anchor:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        
+        .srv-hdr { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+        .srv-hdr h2 { font-family: var(--font-heading); font-size: 2.2rem; margin: 0; text-transform: uppercase; line-height: 1.1; }
+        .srv-desc { font-size: 1.1rem; color: var(--color-text-dim); margin-bottom: 2rem;}
+        
+        .price-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 2.5rem; }
+        .price-card { background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 1.5rem; border-radius: 8px; }
+        .price-card h4 { color: white; display: flex; justify-content: space-between; align-items: center; font-size: 1.2rem; margin-bottom: 0.5rem;}
+        .price-tag { color: var(--color-primary); font-family: var(--font-heading); font-weight: 800; font-size: 1.1rem; }
+        .price-card p { color: var(--color-text-dim); font-size: 0.9rem; margin-bottom: 0.5rem;}
+        .price-card ul { list-style: none; padding: 0; margin-top: 1rem; }
+        .price-card ul li { font-size: 0.85rem; color: #bbb; display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.3rem;}
+        .price-card ul li::before { content: '✔'; color: var(--color-primary); }
+
+        .method-box { background: rgba(246, 0, 0, 0.05); border-left: 3px solid var(--color-primary); padding: 1.5rem; border-radius: 0 8px 8px 0; margin-top: 2rem;}
+        .method-box h3 { margin-bottom: 1rem; font-family: var(--font-heading); }
+        .method-box ol { margin-left: 1.2rem; color: #ddd; }
+        .method-box ol li { margin-bottom: 0.5rem; }
+        
+        .contact-form-section { background: rgba(0,0,0,0.5); border: 1px solid var(--glass-border); padding: 3rem; border-radius: 12px; margin-top: 3rem; text-align: center; }
+        .contact-form-section .contact-form { max-width: 500px; margin: 2rem auto 0; text-align: left;}
+
+        @media (max-width: 768px) {
+            .detailed-services { flex-direction: column; padding-left: 1.5rem !important; padding-right: 1.5rem !important; padding-top: 140px; }
+            .toc-sidebar { width: 100%; position: static; margin-bottom: 2rem; }
+            .price-list { grid-template-columns: 1fr; }
+            .srv-hdr h2 { font-size: 1.8rem; }
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body>
+    <div class="bg-shape bg-shape-2"></div>
+    <!-- Navegación -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="Lautring Logo" style="height: 38px; width: auto;">
+            </a>
+            <ul class="nav-links">
+                <li><a href="servicios.html" class="highlight-link">Servicios</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="index.html#invitaciones">Tarjetas Digitales</a></li>
+            </ul>
+            <div class="navbar-right">
+                <button class="mobile-menu-btn" aria-label="Menú">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"></path></svg>
+                </button>
+                <a href="index.html" class="btn btn-outline">← Volver</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container detailed-services">
+        <!-- Sidebar Navigation -->
+        <aside class="toc-sidebar">
+            <h3 style="margin-bottom: 1rem; font-family: var(--font-heading);">Nuestros Servicios</h3>
+            <a href="#identidad">1. Identidad Corporativa y Branding</a>
+            <a href="#ads">2. Gestión ADS y Meta</a>
+            <a href="#web">3. Desarrollo Web y E-commerce</a>
+            <a href="#impresos">4. Diseño Gráfico Integral</a>
+            <hr style="border:0; border-top: 1px solid var(--glass-border); margin:1.5rem 0;">
+            <a href="#cotizacion-correo" class="btn btn-primary" style="text-align: center; color: white;">Pedir Cotización</a>
+        </aside>
+
+        <!-- Contenido -->
+        <div class="services-content">
+            
+            <!-- SECCION 1 -->
+            <section id="identidad" class="service-anchor">
+                <div class="srv-hdr">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                    </div>
+                    <h2>1. Identidad Corporativa y Branding</h2>
+                </div>
+                <p class="srv-desc">Construimos la esencia visual de tu negocio desde cero o transformamos tu imagen actual para llevarla al siguiente nivel profesional.</p>
+                
+                <div class="price-list">
+                    <div class="price-card">
+                        <h4>Diseño de Logo <span class="price-tag">Desde $50.00</span></h4>
+                        <p>Creación de un identificador visual único y profesional.</p>
+                        <ul>
+                            <li>Variaciones en transparencia (PNG).</li>
+                            <li>Avatar para redes sociales (JPEG).</li>
+                            <li>Formatos editables alta resolución (AI, EPS, SVG).</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Manual de Identidad <span class="price-tag">Desde $100.00</span></h4>
+                        <p>Guía técnica completa que define el uso correcto de tu marca.</p>
+                        <ul>
+                            <li>Modos de color (CMYK/RGB).</li>
+                            <li>Tipografías y restricciones.</li>
+                            <li>Mockups de aplicación real.</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Rediseño de Identidad <span class="price-tag">Desde $100.00</span></h4>
+                        <p>Transformación profunda para marcas en evolución.</p>
+                        <ul><li>Todo el paquete del Manual aplicado a la nueva imagen.</li></ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Logo Animado <span class="price-tag">Desde $50.00</span></h4>
+                        <p>Dale dinamismo a tu marca con movimiento.</p>
+                        <ul><li>Video del logo en alta calidad para RRSS.</li></ul>
+                    </div>
+                </div>
+
+                <div class="method-box">
+                    <h3>Metodología de Trabajo</h3>
+                    <p style="margin-bottom: 1rem; color: #aaa;">Garantizamos que el resultado final sea estético y funcional:</p>
+                    <ol>
+                        <li><strong>Briefing:</strong> Sesión para analizar los aspectos importantes de tu empresa.</li>
+                        <li><strong>Bocetería:</strong> Estudio de prototipos iniciales alineados a la visión.</li>
+                        <li><strong>Pulitura:</strong> Selección y refinamiento de detalles técnicos.</li>
+                        <li><strong>Presentación Final:</strong> Entrega con Mockups y Formatos Editables.</li>
+                    </ol>
+                </div>
+                
+                <div style="margin-top: 2.5rem;">
+                    <a href="https://api.whatsapp.com/send/?phone=584249363066&text=Hola,%20quisiera%20cotizar%20un%20proyecto%20de%20Identidad%20Corporativa%20/Branding" target="_blank" class="btn btn-primary">Cotizar Servicio por WhatsApp</a>
+                </div>
+            </section>
+
+            <!-- SECCION 2 -->
+            <section id="ads" class="service-anchor">
+                <div class="srv-hdr">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                    </div>
+                    <h2>2. Gestión de ADS y Meta (Redes Sociales)</h2>
+                </div>
+                <p class="srv-desc">Atrae clientes calificados y escala tu facturación mediante pautas publicitarias técnicas y contenido persuasivo.</p>
+                
+                <div class="price-list" style="grid-template-columns: 1fr;"> <!-- Formato completo por texto más largo -->
+                    <div class="price-card">
+                        <h4>Paquete 1: Impulso Comercial <span class="price-tag">$250.00 / mes</span></h4>
+                        <p>Tráfico inmediato para negocios con productos listos para vender.</p>
+                        <ul>
+                            <li>Configuración de cuenta en Meta Business.</li>
+                            <li>Estrategia de Ventas (Conversión o Mensajes).</li>
+                            <li>5 Piezas gráficas optimizadas.</li>
+                            <li>Copywriting persuasivo.</li>
+                        </ul>
+                    </div>
+                    <div class="price-card">
+                        <h4>Paquete 2: Autoridad y Crecimiento <span class="price-tag">$350.00 / mes</span></h4>
+                        <p>Diseñado para generar confianza, crear comunidad sólida y vender.</p>
+                        <ul>
+                            <li>Configuración y vinculación de activos digitales.</li>
+                            <li>10 Diseños Premium + 2 Reels Avanzados.</li>
+                            <li>Campaña Doble: Captación de seguidores + Tráfico a ventas.</li>
+                            <li>Copywriting con Storytelling.</li>
+                        </ul>
+                    </div>
+                    <div class="price-card" style="border-color: var(--color-primary);">
+                        <h4>Plan 3: Estrategia Corporativa <span class="price-tag">Cotización a Medida</span></h4>
+                        <p>Despliegue a gran escala para empresas con objetivos altos de facturación.</p>
+                        <ul>
+                            <li>Embudos complejos de venta.</li>
+                            <li>Múltiples Campañas, catálogos y tiendas.</li>
+                            <li>Producción ilimitada de Reels / Pruebas A/B.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="method-box">
+                    <h3>Metodología Técnica (ADS)</h3>
+                    <ol>
+                        <li><strong>Diagnóstico:</strong> Entender el producto, margen y público objetivo.</li>
+                        <li><strong>Configuración Técnica:</strong> Protección anti-bloqueos en Meta y rastreo (Pixel).</li>
+                        <li><strong>Fase Creativa:</strong> Ángulos de venta que conecten.</li>
+                        <li><strong>Optimización Constante:</strong> Asignación inteligente del presupuesto según conversión (RoAS).</li>
+                    </ol>
+                    <p style="margin-top: 1rem; font-size: 0.85rem; color: #888;">* Nota: El monto pactado corresponde a nuestros honorarios de agencia, la inversión publicitaria en la plataforma gráfica se pauta por separado según tus metas comerciales.</p>
+                </div>
+
+                <div style="margin-top: 2.5rem;">
+                    <a href="https://api.whatsapp.com/send/?phone=584249363066&text=Hola,%20me%20interesa%20la%20Gestión%20de%20Campañas%20y%20ADS" target="_blank" class="btn btn-primary">Cotizar Servicio por WhatsApp</a>
+                </div>
+            </section>
+
+            <!-- SECCION 3 -->
+            <section id="web" class="service-anchor">
+                <div class="srv-hdr">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line><line x1="2" y1="7" x2="22" y2="7"></line></svg>
+                    </div>
+                    <h2>3. Desarrollo Web y Soluciones E-Commerce</h2>
+                </div>
+                <p class="srv-desc">Sitios web de alta calidad en WordPress, súper rápidos, 100% personalizables y orientados a la UX y SEO.</p>
+                
+                <div class="price-list">
+                    <div class="price-card">
+                        <h4>Landing Page <span class="price-tag">Desde $250.00</span></h4>
+                        <p>Aterrizaje de alto impacto diseñada para la captura de leads.</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Web Corporativa <span class="price-tag">Desde $450.00</span></h4>
+                        <p>Proyecta tu marca con varias secciones y credibilidad profesional.</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Tienda Online (E-commerce) <span class="price-tag">Desde $1,200.00</span></h4>
+                        <p>Plataforma robusta con carrito, pasarelas de pago e inventarios.</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Mantenimiento Técnico <span class="price-tag">$25.00 / mes</span></h4>
+                        <p>Actualizaciones de plugins, test de rendimiento y respaldos (backups).</p>
+                    </div>
+                </div>
+                
+                 <div class="method-box">
+                    <h3>Ciclo de Desarrollo Web</h3>
+                    <ol>
+                        <li><strong>Estructura (Briefing):</strong> Arquitectura de la información.</li>
+                        <li><strong>Diseño UI/UX:</strong> Prototipo visual elegante.</li>
+                        <li><strong>Desarrollo:</strong> Montaje técnico, configuración de hosting y dominio anual.</li>
+                        <li><strong>Lanzamiento:</strong> Pruebas rigurosas de velocidad (Core Web Vitals).</li>
+                    </ol>
+                </div>
+
+                <div style="margin-top: 2.5rem;">
+                    <a href="https://api.whatsapp.com/send/?phone=584249363066&text=Hola,%20quisiera%20cotizar%20el%20servicio%20de%20Desarrollo%20Web%20/E-commerce" target="_blank" class="btn btn-primary">Cotizar Servicio por WhatsApp</a>
+                </div>
+            </section>
+
+            <!-- SECCION 4 -->
+            <section id="impresos" class="service-anchor">
+                <div class="srv-hdr">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                    </div>
+                    <h2>4. Diseño Gráfico (Impresos y Contenido)</h2>
+                </div>
+                <p class="srv-desc">Creatividad aplicada a soportes físicos y digitales para destacar en anaqueles y en los *feeds* de Instagram / TikTok.</p>
+                
+                <div class="price-list">
+                    <div class="price-card">
+                        <h4>Vallas / Gran Formato <span class="price-tag">$40.00 m²</span></h4>
+                        <p>Manejo espacial optimizado para lectura rápida.</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Diseño de Empaque <span class="price-tag">Desde $100.00</span></h4>
+                        <p>Desarrollo estructural de cajas (Packaging).</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Catálogo Digital Interactivo <span class="price-tag">$75.00</span></h4>
+                        <p>Muestra tu stock eficientemente en WhatsApp.</p>
+                    </div>
+                    <div class="price-card">
+                        <h4>Ediciones y Papelería <span class="price-tag">Variables</span></h4>
+                        <ul>
+                            <li>Edición Básica de Reels ($10) y Avanzada ($25).</li>
+                            <li>Post individuales optimizados RRSS ($10).</li>
+                            <li>Tarjetas, Flyers y Broshure Comercial.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2.5rem;">
+                    <a href="https://api.whatsapp.com/send/?phone=584249363066&text=Hola,%20quisiera%20cotizar%20un%20proyecto%20de%20Diseño%20Gráfico%20/Piezas%20Audiovisuales" target="_blank" class="btn btn-primary">Cotizar Servicio por WhatsApp</a>
+                </div>
+            </section>
+
+            <!-- FORMULARIO DE COTIZACIÓN -->
+            <section id="cotizacion-correo" class="contact-form-section">
+                <h2 style="font-family: var(--font-heading); color: white;">¿Listo para iniciar tu proyecto?</h2>
+                <p style="color: var(--color-text-dim);">Escríbenos directamente o usa el formulario, y organizaremos una llamada para evaluar tus requerimientos y objetivos únicos.</p>
+                
+                <form class="contact-form" action="https://formsubmit.co/Lautring@gmail.com" method="POST">
+                    <!-- Configuración FormSubmit -->
+                    <input type="hidden" name="_subject" value="✉️ Nueva Cotización desde Lautring.com">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <!-- 🍯 Honeypot anti-spam -->
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                    
+                    <input type="text" name="Nombre" placeholder="Tu Nombre o Empresa" required>
+                    <input style="margin-top: 1rem;" type="email" name="Email" placeholder="Tu Correo Electrónico" required>
+                    
+                    <select name="Servicio de Interes" required style="margin-top: 1rem; width:100%; padding: 1rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--color-border); border-radius: 6px; color: white;">
+                        <option value="" disabled selected>Selecciona el servicio que te interesa...</option>
+                        <option value="Identidad_Branding">Identidad Corporativa / Logo</option>
+                        <option value="Campañas_ADS">Campañas Meta ADS / Marketing</option>
+                        <option value="Desarrollo_Web">Desarrollo Web / Landing / eCommerce</option>
+                        <option value="Diseno_Impresos">Diseño de Impresos / Portadas / Reels</option>
+                        <option value="Otros">Otros (Asesoría General)</option>
+                    </select>
+
+                    <textarea style="margin-top: 1rem;" name="Detalles del Proyecto" placeholder="Cuéntanos brevemente de qué trata tu idea o proyecto..." rows="4" required></textarea>
+                    
+                    <button type="submit" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%;">Enviar Solicitud a Correo → </button>
+                </form>
+                
+                <div style="margin-top: 2rem;">
+                    <p style="color: #666; font-size: 0.9rem;">O si prefieres rapidez, haz <a href="https://api.whatsapp.com/send/?phone=584249363066" target="_blank" style="color: var(--color-primary);">clic aquí para ir al WhatsApp</a>.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" style="padding-top: 2rem;">
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Lautring Agencia Digital. Todos los derechos reservados.</p>
+            <div class="legal-links">
+                <a href="legal-privacidad.html">Política de Privacidad</a>
+                <span class="legal-divider">|</span>
+                <a href="legal-terminos.html">Términos y Condiciones</a>
+            </div>
+            <p style="font-size: 0.85rem;">Diseñado por <a href="https://www.instagram.com/istorrez/" target="_blank" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Sergio Torrez</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

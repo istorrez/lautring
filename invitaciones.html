@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitaciones Digitales Premium | Lautring</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(20,20,24,1) 0%, rgba(7,7,9,1) 100%);
+            border-bottom: 1px solid var(--color-border);
+        }
+        .page-title {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+        }
+        .page-title span { color: var(--color-primary); }
+        .page-subtitle {
+            font-size: 1.2rem;
+            color: var(--color-text-dim);
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+            margin-top: 5rem;
+        }
+        .feature-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            text-align: left;
+            transition: var(--transition-smooth);
+        }
+        .feature-item:hover {
+            border-color: var(--color-primary);
+            transform: translateY(-5px);
+        }
+        .feat-icon {
+            color: var(--color-primary);
+            background: rgba(246, 0, 0, 0.1);
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+        }
+        .price-banner {
+            background: var(--color-primary);
+            color: white;
+            padding: 4rem 2rem;
+            border-radius: 16px;
+            text-align: center;
+            margin: 5rem 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(246, 0, 0, 0.3);
+        }
+        .price-banner h2 { font-family: var(--font-heading); font-size: 3rem; margin-bottom: 0.5rem; }
+        .price-banner p { font-size: 1.1rem; opacity: 0.9; max-width: 600px; margin: 0 auto; }
+        
+        .briefing-box {
+            background: var(--glass-bg);
+            border: 1px solid var(--color-border);
+            border-radius: 16px;
+            padding: 4rem;
+            margin-bottom: 5rem;
+        }
+        .form-section-title {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: white;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+        .form-group.full { grid-column: 1 / -1; }
+        .form-group label { font-size: 0.9rem; color: var(--color-text-dim); font-weight: 500; }
+        .form-group input, .form-group select, .form-group textarea {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-border);
+            padding: 1rem;
+            border-radius: 6px;
+            color: white;
+            font-family: var(--font-body);
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        
+        @media (max-width: 992px) {
+            .feature-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .feature-grid { grid-template-columns: 1fr; }
+            .form-grid { grid-template-columns: 1fr; }
+            .briefing-box { padding: 2rem; }
+            .page-title { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.svg" alt="Lautring Logo" style="height: 38px; width: auto;">
+            </a>
+            <ul class="nav-links">
+                <li><a href="nosotros.html">La Agencia</a></li>
+                <li><a href="index.html#servicios">Servicios</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+            </ul>
+            <div class="navbar-right">
+                <button class="mobile-menu-btn" aria-label="Menú">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"></path></svg>
+                </button>
+                <a href="index.html" class="btn btn-outline">← Volver a Inicio</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Header Portada -->
+    <section class="page-header">
+        <div class="container" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4rem; text-align: left;">
+            <div style="flex: 1; min-width: 300px;">
+                <h1 class="page-title" style="text-align: left;">Invitaciones Digitales <span>Interactivas</span></h1>
+                <p class="page-subtitle" style="text-align: left; margin: 0;">Transformamos la puerta de entrada a tu evento en una experiencia digital única. Nuestras invitaciones son Landing Pages personalizadas (Premium), diseñadas para emocionar a tus invitados y facilitar la organización de tu celebración en formato de alta tecnología.</p>
+            </div>
+            <div class="invitaciones-visual" style="flex: 1; display: flex; justify-content: center; min-width: 300px;">
+                <div class="mockup-card" style="transform: rotate(-3deg);">
+                    <div class="mockup-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg>
+                        Evento Corporativo VIP
+                    </div>
+                    <div class="mockup-body" style="background: linear-gradient(135deg, #111 0%, #2a2a35 100%);">
+                        <h4 class="boda-title" style="color: white; font-size: 1.6rem; margin-bottom: 0.5rem;">Premios Emprende</h4>
+                        <p class="boda-date" style="color: var(--color-primary); font-weight: 600;">Networking 2026</p>
+                        <div class="mockup-features" style="margin-top: 1rem;">
+                            <span class="feat" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.1); color: #ddd;"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> RSVP PRO</span>
+                            <span class="feat" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.1); color: #ddd;"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Agenda</span>
+                        </div>
+                        <button class="btn btn-primary btn-small" style="margin-top: 1rem;">Confirmar Empresa</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section class="container" style="padding-top: 5rem;">
+        <div class="section-header">
+            <h2 class="section-title">Características e Interacciones</h2>
+            <p class="section-subtitle">Lo último en tendencia para Quince Años, Bodas, Aniversarios y Eventos Corporativos Magistrales.</p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+                <h3>Ambiente Musical</h3>
+                <p style="color: var(--color-text-dim); margin-top: 0.5rem; font-size: 0.95rem;">Banda sonora personalizada que se activa automáticamente al abrir la invitación y brinda inmersión.</p>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
+                <h3>Geolocalización</h3>
+                <p style="color: var(--color-text-dim); margin-top: 0.5rem; font-size: 0.95rem;">Botón interactivo con enlace directo a Google Maps para trazar la ruta de la ubicación del evento.</p>
+            </div>
+
+            <div class="feature-item">
+                <div class="feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg></div>
+                <h3>Multimedia Premium</h3>
+                <p style="color: var(--color-text-dim); margin-top: 0.5rem; font-size: 0.95rem;">Integración de foto principal elegante, videos dedicatorios u hermosas galerías fotográficas del anfitrión.</p>
+            </div>
+
+            <div class="feature-item">
+                <div class="feat-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+                <h3>Confirmación (RSVP)</h3>
+                <p style="color: var(--color-text-dim); margin-top: 0.5rem; font-size: 0.95rem;">Sistema de confirmación para recopilar asistencia, número de acompañantes y restricciones alimenticias de tus invitados.</p>
+            </div>
+        </div>
+
+        <div class="price-banner">
+            <h2 style="text-transform: uppercase;">Inversión: Desde $75.00</h2>
+            <p>El costo final se ajusta según la complejidad visual y las expansiones o recargas multimedia requeridas.</p>
+        </div>
+        
+        <!-- Metodología -->
+        <div class="section-header">
+            <h2 class="section-title">Metodología de Trabajo</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 5rem;">
+            <div style="text-align: center;">
+                <h3 style="color: var(--color-primary); font-family: var(--font-heading); margin-bottom: 0.5rem; font-size: 1.4rem;">1. Recepción</h3>
+                <p style="color: var(--color-text-dim); font-size: 0.9rem;">Analizamos tu formulario de solicitud y te contactamos para recibir los recursos multimedia.</p>
+            </div>
+            <div style="text-align: center;">
+                <h3 style="color: var(--color-primary); font-family: var(--font-heading); margin-bottom: 0.5rem; font-size: 1.4rem;">2. Diseño UI</h3>
+                <p style="color: var(--color-text-dim); font-size: 0.9rem;">Creación de la propuesta visual (Canvas/Boceto) alineada estéticamente a tu paleta de colores.</p>
+            </div>
+            <div style="text-align: center;">
+                <h3 style="color: var(--color-primary); font-family: var(--font-heading); margin-bottom: 0.5rem; font-size: 1.4rem;">3. Desarrollo</h3>
+                <p style="color: var(--color-text-dim); font-size: 0.9rem;">Montaje tecnológico en plataforma Web. Integración de música, bases de datos y GPS operativo.</p>
+            </div>
+            <div style="text-align: center;">
+                <h3 style="color: var(--color-primary); font-family: var(--font-heading); margin-bottom: 0.5rem; font-size: 1.4rem;">4. Lanzamiento</h3>
+                <p style="color: var(--color-text-dim); font-size: 0.9rem;">Entrega de tu Enlace Privado, asegurado y listo para compartir y viralizar tu invitación.</p>
+            </div>
+        </div>
+
+        <!-- Formulario VIP de Formsubmit -->
+        <div class="briefing-box" id="briefing">
+            <div class="section-header" style="margin-bottom: 2rem;">
+                <h2 class="section-title">Formulario de Briefing</h2>
+                <p class="section-subtitle">Para comenzar con el diseño, completa este formulario estratégico con todos los datos logísticos de tu fiesta. Nos llegará directamente a nuestro correo analista para estructurar tu proyecto.</p>
+            </div>
+
+            <form class="briefing-form" action="https://formsubmit.co/Lautring@gmail.com" method="POST">
+                <!-- Configuración FormSubmit -->
+                <input type="hidden" name="_subject" value="✉️ Nuevo Briefing de Invitación VIP — Lautring.com">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <!-- 🍯 Honeypot anti-spam -->
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                
+                <h3 class="form-section-title">1. Datos del Solicitante (Contacto)</h3>
+                <div class="form-grid" style="margin-bottom: 3rem;">
+                    <div class="form-group full">
+                        <label>Nombre y Apellido de quien contrata el servicio</label>
+                        <input type="text" name="Nombre_Cliente" placeholder="Ej: María Hernández" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Tu Teléfono / WhatsApp</label>
+                        <input type="tel" name="Telefono_Cliente" placeholder="Ej: +58 412... o 424..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Tu Correo Electrónico</label>
+                        <input type="email" name="Correo_Cliente" placeholder="A este correo te enviaremos la cotización" required>
+                    </div>
+                </div>
+
+                <h3 class="form-section-title">2. Información Básica del Evento</h3>
+                <div class="form-grid" style="margin-bottom: 3rem;">
+                    <div class="form-group full">
+                        <label>Nombre del Festejado(a) o Anfitriones</label>
+                        <input type="text" name="Nombres_Evento" placeholder="Ej: Carlos & Sofía / Mis 15 Sofía" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Tipo de Evento</label>
+                        <select name="Tipo_Evento" required>
+                            <option value="">Selecciona una categoría...</option>
+                            <option value="Boda">Boda</option>
+                            <option value="Quince Años">15 Años</option>
+                            <option value="Aniversario">Aniversario</option>
+                            <option value="Fiesta Privada">Fiesta Privada / Cumpleaños</option>
+                            <option value="Corporativo">Evento Corporativo</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Fecha y Hora del Evento</label>
+                        <input type="text" name="Fecha_y_Hora" placeholder="Ej: Sábado 14 de Noviembre, 8:00 PM" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Código de Vestimenta (Dress-code)</label>
+                        <input type="text" name="Codigo_Vestimenta" placeholder="Ej: Formal, Semi-formal, Etiqueta Rigurosa..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico para la Organización (RSVP)</label>
+                        <input type="email" name="Correo_RSVP" placeholder="A este correo llegarán las confirmaciones de asistencia" required>
+                    </div>
+                </div>
+
+                <h3 class="form-section-title">3. Logística y Ubicación Espacial</h3>
+                <div class="form-grid" style="margin-bottom: 3rem;">
+                    <div class="form-group full">
+                        <label>URL (Enlace) de Google Maps o Waze</label>
+                        <input type="url" name="Enlace_Google_Maps" placeholder="Pega el enlace exacto del salón o recepción">
+                    </div>
+                    <div class="form-group full">
+                        <label>Dirección Explicativa Completa (Salón, Ciudad)</label>
+                        <textarea name="Direccion_Escrita" rows="2" placeholder="Ej: Gran Salón del Hotel Diamante. Avenida Las Américas, Puerto Ordaz, Bolívar." required></textarea>
+                    </div>
+                </div>
+
+                <h3 class="form-section-title">4. Personalización y Estética</h3>
+                <div class="form-grid" style="margin-bottom: 3rem;">
+                    <div class="form-group">
+                        <label>Estilo Visual Deseado</label>
+                        <select name="Estilo_Grafico" required>
+                            <option value="">Selecciona un estilo arquitectónico...</option>
+                            <option value="Clásico Elegante">Clásico y Elegante</option>
+                            <option value="Moderno Minimalista">Moderno y Minimalista (Tecnológico)</option>
+                            <option value="Romántico / Floral">Romántico / Floral</option>
+                            <option value="Premium Nocturno">Premium Nocturno (Dark Mode, Destellos)</option>
+                            <option value="Temático Personaje">Temático Especializado (Describir abajo)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Paleta de Colores Preferida (Max 3 tonos)</label>
+                        <input type="text" name="Paleta_Colores" placeholder="Ej: Blanco, Dorado y tonos champaña..." required>
+                    </div>
+                    <div class="form-group full">
+                        <label>Frase Especial o Dedicatoria para la Portada principal</label>
+                        <textarea name="Frase_Especial" rows="2" placeholder="Ej: 'Hay momentos en la vida que son irrepetibles, compártelos con nosotros...'"></textarea>
+                    </div>
+                    <div class="form-group full">
+                        <label>Pista Sensorial (Canción de Fondo)</label>
+                        <input type="text" name="Cancion_Ambiente" placeholder="Nombre completo de la canción y Artista o Enlace YouTube">
+                    </div>
+                </div>
+
+                <div class="form-group full">
+                    <button type="submit" class="btn btn-primary btn-large" style="width: 100%; font-size: 1.1rem; padding: 1.2rem;">Enviar Briefing Confidencial y Solicitar Producción</button>
+                    <p style="text-align: center; color: var(--color-text-dim); margin-top: 1rem; font-size: 0.85rem;">Toda información introducida está amparada bajo nuestras Políticas de Privacidad. Tu equipo Lautring validará los datos.</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="padding-top: 2rem;">
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Lautring Agencia Digital. Todos los derechos reservados.</p>
+            <div class="legal-links">
+                <a href="legal-privacidad.html">Política de Privacidad</a>
+                <span class="legal-divider">|</span>
+                <a href="legal-terminos.html">Términos y Condiciones</a>
+            </div>
+            <p style="font-size: 0.85rem;">Diseñado por <a href="https://www.instagram.com/istorrez/" target="_blank" style="color: var(--color-primary); text-decoration: none; font-weight: 600;">Sergio Torrez</a></p>
+        </div>
+    </footer>
+</body>
+</html>
